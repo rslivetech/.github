@@ -25,4 +25,4 @@ Live sound doesn't get a second take—your tools shouldn't need one either. We 
 ### Get in Touch
 
 - Website: [rslive.tech](https://rslive.tech)
-- General & Engineering Inquiries: `livehelp@lplus.tech`
+- General & Engineering Inquiries: `livetech@lplus.tech`

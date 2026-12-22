@@ -1,19 +1,18 @@
+# We make lives.
+
+Tools, manuals, and reference work shared openly with the live audio community. We build reliable, no-gimmick hardware, software, and DSP for real live-sound workflows—and open what helps the field move forward.
+
+**Open-source hub:** [rslive.tech/open-source](https://rslive.tech/open-source) · **Website:** [rslive.tech](https://rslive.tech) · **Contact:** [rslive.tech/contact](https://rslive.tech/contact)
+
 <p align="center">
-  <a href="https://rslive.tech/en/open-source">
+  <a href="https://rslive.tech/open-source">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/rs-heart-gh-dark.svg" />
       <source media="(prefers-color-scheme: light)" srcset="./assets/rs-heart-gh-light.svg" />
-      <img alt="RS Live Technologies loves GitHub" src="./assets/rs-heart-gh-light.svg" width="320" />
+      <img alt="RS Live Technologies loves GitHub" src="./assets/rs-heart-gh-light.svg" width="480" />
     </picture>
   </a>
 </p>
-
-# RS Live Technologies
-
-**We make lives.**  
-Tools, manuals, and reference work shared openly with the live audio community.
-
-We build reliable, no-gimmick hardware, software, and DSP for real live-sound workflows—and open what helps the field move forward.
 
 ### Built with the Community
 
@@ -25,14 +24,14 @@ We build reliable, no-gimmick hardware, software, and DSP for real live-sound wo
 
 | Project | Scope | Description |
 | --- | --- | --- |
-| [SSLmanualCHN](https://github.com/rslivetech/SSLmanualCHN) · [Docs](https://rslive.tech/en/open-source/SSLmanualCHN) | `GPL-3.0` · Documentation | Community-maintained Chinese edition of SSL Live Help with glossary alignment and offline reading. |
-| [SuperRackTools](https://github.com/rslivetech/SuperRackTools) · [Docs](https://rslive.tech/en/open-source/SuperRackTools) | `GPL-3.0` · macOS, Windows | Desktop utility for Waves SuperRack sessions supporting batch renaming, status matrices, and preset management. |
-| [StagePlot-Remake](https://github.com/rslivetech/StagePlot-Remake) · [Docs](https://rslive.tech/en/open-source/StagePlot-Remake) | `MIT` · Asset library | High-definition remastered and continuously expanded StagePlot image assets in tribute to the creator of StagePlotPro. |
+| [SSLmanualCHN](https://github.com/rslivetech/SSLmanualCHN)<br><sub>[Overview](https://rslive.tech/open-source/SSLmanualCHN)</sub> | `GPL-3.0`<br>Documentation | Community-maintained Chinese edition of SSL Live Help with glossary alignment and offline reading. |
+| [SuperRackTools](https://github.com/rslivetech/SuperRackTools)<br><sub>[Overview](https://rslive.tech/open-source/SuperRackTools)</sub> | `GPL-3.0`<br>macOS, Windows | Desktop utility for Waves SuperRack sessions supporting batch renaming, status matrices, and preset management. |
+| [StagePlot-Remake](https://github.com/rslivetech/StagePlot-Remake)<br><sub>[Overview](https://rslive.tech/open-source/StagePlot-Remake)</sub> | `MIT`<br>Asset library | High-definition remastered and continuously expanded StagePlot image assets in tribute to the creator of StagePlotPro. |
 
-More products and resources: **EK Toolbox** and docs at [rslive.tech](https://rslive.tech) · Open-source hub: [EN](https://rslive.tech/en/open-source) / [中文](https://rslive.tech/zh-Hans/open-source)
+More from RS Live Technologies: **EK Toolbox** and documentation at [rslive.tech](https://rslive.tech).
 
 ### Join the Conversation
 
 - Issues, corrections, or PRs: open an issue in the relevant repository under [@rslivetech](https://github.com/rslivetech).
-- Suggest a tool or resource: [rslive.tech/en/contact](https://rslive.tech/en/contact)
+- Suggest a tool or resource: [rslive.tech/contact](https://rslive.tech/contact)
 - General & engineering inquiries: `livetech@lplus.tech`

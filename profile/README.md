@@ -2,7 +2,7 @@
 
 Tools, manuals, and reference work shared openly with the live audio community. We build reliable, no-gimmick hardware, software, and DSP for real live-sound workflows—and open what helps the field move forward.
 
-**Open-source hub:** [rslive.tech/open-source](https://rslive.tech/open-source) · **Website:** [rslive.tech](https://rslive.tech) · **Contact:** [rslive.tech/contact](https://rslive.tech/contact)
+**Open-source hub:** [rslive.tech/open-source](https://rslive.tech/open-source)
 
 <p align="center">
   <a href="https://rslive.tech/open-source">
@@ -33,5 +33,6 @@ More from RS Live Technologies: **EK Toolbox** and documentation at [rslive.tech
 ### Join the Conversation
 
 - Issues, corrections, or PRs: open an issue in the relevant repository under [@rslivetech](https://github.com/rslivetech).
-- Suggest a tool or resource: [rslive.tech/contact](https://rslive.tech/contact)
+- Website: [rslive.tech](https://rslive.tech)
+- Contact & tool suggestions: [rslive.tech/contact](https://rslive.tech/contact)
 - General & engineering inquiries: `livetech@lplus.tech`
